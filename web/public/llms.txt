@@ -1,0 +1,38 @@
+# DESAigual
+
+> Historia interactiva de datos sobre el acceso a pie a los desfibriladores (DESA) en Castilla y León. No mide cuántos desfibriladores hay, sino a cuántas personas alcanza la red según el lugar donde viven.
+
+- Web: https://desaigual.space/
+- Idioma: español
+- Autor: Roger González March, investigador del Creative Intelligence Lab del Barcelona Supercomputing Center y estudiante de doctorado en la Universitat Pompeu Fabra
+- Candidatura a los Premios Datos Abiertos de Castilla y León 2026 (Periodismo de datos; Productos y servicios)
+
+## Resultados principales
+
+- Castilla y León tiene 2.008 desfibriladores registrados; 1.933 tienen coordenadas aceptadas y entran en el cálculo.
+- El análisis cubre 2.237 de los 2.248 municipios y 2.396.444 habitantes (99,9 % de la población regional).
+- El 37,6 % de la población queda a cinco minutos o menos a pie del DESA más cercano; el 59,6 %, a diez minutos o menos; el 66,8 %, a quince minutos o menos.
+- Para unas 797.000 personas el recorrido supera los quince minutos o queda fuera de los límites del modelo. El 82,3 % de ellas vive en municipios de menos de 10.000 habitantes.
+- El 80,4 % de los municipios tiene menos de 500 habitantes, mientras nueve municipios de 50.000 habitantes o más concentran el 44,3 % de la población.
+- León: el 66,2 % de la población analizada queda a cinco minutos o menos (8.633 edificios). Ponferrada: el 28 % (11.857 edificios).
+- Un análisis complementario estima el tiempo en coche hasta 14 hospitales con urgencias.
+
+## Método
+
+- La población se sitúa en edificios residenciales del Catastro (1.838 municipios), en geometrías de OpenStreetMap (391) o en un punto municipal (19), repartida según la superficie residencial.
+- Desde cada edificio se calcula el recorrido hasta el DESA más cercano sobre la red peatonal de OpenStreetMap, a 4,8 km/h, con un límite de 360 minutos.
+- Los resultados se resumen a 5, 10 y 15 minutos y se ponderan por la población municipal.
+- Herramientas: Python, DuckDB, React, Vite, MapLibre y Three.js.
+- Limitaciones: los tiempos describen recorridos a pie. No incluyen los horarios de disponibilidad de cada DESA ni los tiempos de respuesta sanitaria.
+
+## Fuentes
+
+- Registro de desfibriladores, Datos Abiertos de Castilla y León: https://datosabiertos.jcyl.es/web/jcyl/set/es/salud/desfibriladores_espacios_fisicos/1284786686472
+- Municipios y población, Datos Abiertos de Castilla y León: https://datosabiertos.jcyl.es/web/jcyl/set/es/sector-publico/municipios/1284278782067
+- Hospitales y urgencias hospitalarias, Datos Abiertos de Castilla y León
+- Edificios del Catastro (INSPIRE): https://www.catastro.hacienda.gob.es/webinspire/index.html
+- OpenStreetMap
+
+## Más contexto
+
+- Artículo en Rampa: https://www.rampa.space/es/actualidad/desaigual-desfibriladores-castilla-y-leon
